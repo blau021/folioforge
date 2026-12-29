@@ -8,7 +8,7 @@
   "homepage": "https://edentext.app/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/stffnb/edentext.git"
+    "url": "git+https://github.com/blau021/folioforge.git"
   },
   "scripts": {
     "dev": "vite --host",
